@@ -10,7 +10,10 @@ export default function PrivacyPolicy() {
           <Link to="/" className="text-stone-400 hover:text-stone-900 transition-colors">
             <ArrowLeft className="w-5 h-5" />
           </Link>
-          <div className="text-xl font-bold tracking-tight text-emerald-900">DairyNest</div>
+          <div className="flex items-center gap-2">
+            <img src="/logo.png" alt="DairyNest" className="w-8 h-8 object-contain" onError={(e) => e.currentTarget.style.display = 'none'} />
+            <div className="text-xl font-bold tracking-tight text-emerald-900">DairyNest</div>
+          </div>
         </div>
       </nav>
 

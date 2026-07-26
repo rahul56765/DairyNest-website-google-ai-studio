@@ -133,7 +133,10 @@ export default function Home() {
       {/* Navigation */}
       <nav className="fixed top-0 inset-x-0 z-40 bg-white/80 backdrop-blur-md border-b border-stone-200/50">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="text-2xl font-bold tracking-tight text-emerald-900">DairyNest</div>
+          <Link to="/" className="flex items-center gap-3">
+            <img src="/logo.png" alt="DairyNest" className="w-10 h-10 object-contain" onError={(e) => e.currentTarget.style.display = 'none'} />
+            <div className="text-2xl font-bold tracking-tight text-emerald-900">DairyNest</div>
+          </Link>
           <button 
             onClick={() => { setIsAuthModalOpen(true); setAuthStep('initial'); }}
             className="px-6 py-2.5 bg-emerald-900 text-white rounded-full font-medium hover:bg-emerald-800 transition-colors"
@@ -421,7 +424,10 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-white border-t border-stone-200 relative z-20">
         <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="text-xl font-bold text-emerald-900">DairyNest</div>
+          <div className="flex items-center gap-3">
+            <img src="/logo.png" alt="DairyNest" className="w-8 h-8 object-contain grayscale opacity-60" onError={(e) => e.currentTarget.style.display = 'none'} />
+            <div className="text-xl font-bold text-emerald-900">DairyNest</div>
+          </div>
           <div className="flex gap-6 text-sm text-stone-500 font-medium">
             <Link to="/privacy-policy" className="hover:text-emerald-700 transition-colors">Privacy Policy</Link>
             <Link to="/account-deletion" className="hover:text-emerald-700 transition-colors">Account Deletion</Link>
