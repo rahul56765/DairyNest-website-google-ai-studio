@@ -436,7 +436,6 @@ export default function Home() {
           <div className="text-stone-400 text-sm">© {new Date().getFullYear()} DairyNest. All rights reserved.</div>
         </div>
       </footer>
-      <script dangerouslySetInnerHTML={{__html: `window.firebase = window.firebase || {};`}} />
     </div>
   );
 }
