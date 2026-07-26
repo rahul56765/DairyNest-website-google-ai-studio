@@ -1,0 +1,6 @@
+{
+  "name": "DairyNest",
+  "description": "Premium animated landing page for DairyNest with Firebase Google Auth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

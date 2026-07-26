@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Customer or Admin registration data",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 100 },
+        "email": { "type": "string", "maxLength": 150 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "phoneNumber": { "type": "string", "maxLength": 20 },
+        "createdAt": { "type": "number" },
+        "otpVerified": { "type": "boolean" },
+        "registrationSource": { "type": "string", "maxLength": 50 },
+        "role": { "type": "string", "maxLength": 20, "enum": ["customer", "admin"] },
+        "contacted": { "type": "boolean" },
+        "subscriptionStarted": { "type": "boolean" },
+        "notes": { "type": "string", "maxLength": 2000 }
+      },
+      "required": ["uid", "name", "email", "createdAt", "role"]
+    },
+    "Settings": {
+      "title": "Settings",
+      "description": "Global settings for the landing page",
+      "type": "object",
+      "properties": {
+        "businessName": { "type": "string", "maxLength": 100 },
+        "whatsappNumber": { "type": "string", "maxLength": 20 },
+        "supportEmail": { "type": "string", "maxLength": 150 },
+        "privacyPolicy": { "type": "string", "maxLength": 50000 },
+        "termsConditions": { "type": "string", "maxLength": 50000 },
+        "accountDeletion": { "type": "string", "maxLength": 50000 }
+      },
+      "required": []
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "Stores user profiles."
+    },
+    "settings/{settingId}": {
+      "schema": "Settings",
+      "description": "Stores global app settings."
+    }
+  }
+}
