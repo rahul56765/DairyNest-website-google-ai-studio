@@ -11,7 +11,7 @@ export default function PrivacyPolicy() {
             <ArrowLeft className="w-5 h-5" />
           </Link>
           <div className="flex items-center gap-2">
-            <img src="/logo.png" alt="DairyNest" className="w-8 h-8 object-contain" onError={(e) => e.currentTarget.style.display = 'none'} />
+            <img src="./logo.png" alt="DairyNest" className="w-8 h-8 object-contain" onError={(e) => e.currentTarget.style.display = 'none'} />
             <div className="text-xl font-bold tracking-tight text-emerald-900">DairyNest</div>
           </div>
         </div>
